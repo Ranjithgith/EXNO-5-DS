@@ -345,6 +345,24 @@ plt.show()
 
 <img width="657" height="472" alt="image" src="https://github.com/user-attachments/assets/c980ee1c-56e3-4e81-95a2-b5b144917a37" />
 
+## summary:
+
+Line plots: a basic y = x² curve, axis labels and titles, two lines on one graph with a legend, and style customization (dashed green line, circle markers, axis limits).
+Comparison plot: apple vs. orange crop yields from 2000 to 2011.
+Scatter plot: star markers with a legend.
+Math curves: a sine wave with NumPy and a smooth spline with SciPy's make_interp_spline.
+Area charts: fill_between and a stacked area chart with stackplot.
+Bar chart: five bars with custom colors.
+Histograms: two examples with different bin and color settings.
+Box plot: drawn from 100 random normal values (seed 0).
+Pie charts: one with exploded slices, shadow and percentages, and one comparing programming languages.
+
+Issues
+
+The first histogram reassigns range as a variable, which shadows Python's built-in range(). It also triggers a deprecation warning, because range is passed positionally to hist() and will be keyword-only in Matplotlib 3.11.
+The area, stacked area and box plot examples rely on variables defined earlier (x, y1, y2, y3, np), so running them out of order will fail.
+The area plot's legend labels are 'y1' and '2', and the second looks like a typo.
+The bar chart passes only two colors for five bars, so the colors repeat.
 
 # Result:
 
